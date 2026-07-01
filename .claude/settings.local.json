@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($src = \"C:\\\\Users\\\\Jacob WPS\\\\wkspaces\\\\MCPServerPlayground\"; $snap = Join-Path $src \"snapshots\\\\01-stdio\"; New-Item -ItemType Directory -Force -Path $snap | Out-Null; Copy-Item -Path \\(Join-Path $src \"src\"\\) -Destination $snap -Recurse -Force; Copy-Item -Path \\(Join-Path $src \"scripts\"\\) -Destination $snap -Recurse -Force; Copy-Item -Path \\(Join-Path $src \"package.json\"\\), \\(Join-Path $src \"tsconfig.json\"\\), \\(Join-Path $src \".gitignore\"\\) -Destination $snap -Force; Get-ChildItem -Recurse -File $snap | Select-Object -ExpandProperty FullName)"
+    ]
+  }
+}
